@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twist Band · 纸带实验台</title>
+<link rel="stylesheet" href="station.css">
+</head>
+<body>
+<header class="mast"><div><span>纸样室 / Paper Lab</span><h1>Twist Band</h1></div><button id="new-band" class="quiet">换一条新纸</button></header>
+<main>
+  <div class="first-row">
+    <section class="card stock" aria-labelledby="stock-title">
+      <h2 id="stock-title">架纸与合口</h2>
+      <p id="stock-state"></p>
+      <div class="actions"><button id="attach">接下一段</button><button id="straight" class="quiet">直胶合口</button><button id="twist" class="quiet">半扭合口</button></div>
+      <ul id="seams" class="seams" aria-label="实际胶口端点"></ul>
+    </section>
+    <section class="card legacy" aria-labelledby="legacy-title">
+      <h2 id="legacy-title">旧纸样投影</h2>
+      <canvas id="legacy" width="240" height="112" aria-label="旧纸宽和刀数"></canvas>
+      <button id="get-png" class="quiet">下载旧 PNG</button>
+    </section>
+  </div>
+  <section class="card bench" aria-labelledby="cut-title">
+    <h2 id="cut-title">实裁台</h2>
+    <p>每条刀位断开两枚原纸格之间的一条接边。看同色纸片，或读下面的原格清单。</p>
+    <div id="strip" class="strip" aria-label="实际纸段与纸片"></div>
+    <div id="cuts" class="cut-bank" aria-label="实裁刀位"></div>
+    <output id="pieces" aria-live="polite"></output>
+    <ul id="members" class="pieces" aria-label="实片原格"></ul>
+    <ol id="cut-log" class="cuts" aria-label="真实逐刀原证"></ol>
+    <button id="get-csv" class="quiet">下载真刀 CSV</button>
+  </section>
+  <div class="first-row">
+    <section class="card" aria-labelledby="order-title">
+      <h2 id="order-title">余料切单</h2>
+      <p>从首刀 L00 接着做。分开 A、B，A 与储料标在同片，交两片。</p>
+      <form id="order-form">
+        <label>总刀上限 <input id="order-max" type="number" min="1" max="24" value="9" required></label>
+        <label>小片最少格 <input id="order-min" type="number" min="1" max="8" value="1" required></label>
+        <label>保护刀位 <select id="order-guard"></select></label>
+        <button class="quiet" type="submit">更新切单</button>
+      </form>
+      <output id="order-readout"></output>
+    </section>
+    <section class="card archive" aria-labelledby="archive-title">
+      <h2 id="archive-title">交班原档</h2>
+      <p>原档带回实际合口、已走的刀和当前夹位。</p>
+      <div class="actions"><button id="store" class="quiet">保存本台</button><button id="restore" class="quiet">重开本台</button><button id="get-archive" class="quiet">下载原档</button><label class="file-label" for="open-file">导入原档</label><input id="open-file" type="file" accept=".json,application/json"></div>
+      <output id="status" aria-live="polite"></output>
+    </section>
+  </div>
+  <section class="card receiver" aria-labelledby="receiver-title">
+    <h2 id="receiver-title">封件与裁夹</h2>
+    <p id="seal-state">请先合一条完整半扭纸带。</p>
+    <div class="actions"><button id="seal">封完整半扭带</button><div id="fixtures" class="actions"></div></div>
+    <div id="fixture-station" hidden>
+      <h3 id="fixture-name"></h3>
+      <button id="next">沿下一导槽实划</button><output id="fixture-steps" aria-live="polite"></output>
+      <p id="fixture-old"></p><p id="fixture-result"></p>
+      <ol id="fixture-log" class="cuts" aria-label="裁夹逐刀记录"></ol>
+      <button id="get-receipt" class="quiet">下载夹证 JSON</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="src/app.mjs"></script>
+</body>
+</html>
