@@ -1,0 +1,225 @@
+{
+  "kind": "twist-band-handover-manifest/v1",
+  "shiftDate": "2026-12-06",
+  "generatedAt": "2026-12-06T11:13:35.027Z",
+  "rebuiltBy": "tools/verify-handover.mjs",
+  "serverEntry": "cd /workspace && python3 -m http.server 8000",
+  "fileCount": 43,
+  "files": [
+    {
+      "path": "handover/e2e/app-legacy-straight.png",
+      "bytes": 4969,
+      "sha256": "ce9747ed8f18aeb3860b4b33c6cfc25cf07e9b119aa034f97815b29582bdf4d2"
+    },
+    {
+      "path": "handover/e2e/app-legacy-twist.png",
+      "bytes": 4969,
+      "sha256": "ce9747ed8f18aeb3860b4b33c6cfc25cf07e9b119aa034f97815b29582bdf4d2"
+    },
+    {
+      "path": "handover/e2e/desktop-covered.png",
+      "bytes": 242573,
+      "sha256": "840ba33016e1b4dee724580b2d1f0a21be9f8c829d3d6727f5ec0b46263ce90e"
+    },
+    {
+      "path": "handover/e2e/desktop-import-rejected.png",
+      "bytes": 226048,
+      "sha256": "1e46b7d1a1283449929dacd5617029c03bb1d895b345331b9e42a327e12b075f"
+    },
+    {
+      "path": "handover/e2e/desktop-tight-ledger.png",
+      "bytes": 289697,
+      "sha256": "afdc337272b0abcf040ef7ddef07c9145427cfa95691bd87599351078f50b8cc"
+    },
+    {
+      "path": "handover/e2e/desktop-twist-central.png",
+      "bytes": 218672,
+      "sha256": "4b12193a8b13c577a66da6d9bf9709cdd244a947adc1bdcbd47540a4ae15de2b"
+    },
+    {
+      "path": "handover/e2e/e2e-report.json",
+      "bytes": 3709,
+      "sha256": "06afcc179ab8b80b2e071c101688ca73ba1a3dd8bd50333a90ff49c67fa90bbc"
+    },
+    {
+      "path": "handover/e2e/phone-l00-half.png",
+      "bytes": 496471,
+      "sha256": "4a2de78adee3aded8a933d769d2fc50a4c44b715962d9bd0e08ad6aed102670b"
+    },
+    {
+      "path": "handover/e2e/phone-plan.png",
+      "bytes": 887573,
+      "sha256": "8b82db0f24d0d4e555d736f3b1ac7e637bd608109bc039a4429d5d30cd7cbc76"
+    },
+    {
+      "path": "handover/e2e/ui-middle-receipt.json",
+      "bytes": 1814,
+      "sha256": "9c3ffffe3a682c90b5f5ab5a84f27fa167b6f225ebc0d5fb7cb17b9daf97a32b"
+    },
+    {
+      "path": "handover/HANDOVER.md",
+      "bytes": 25632,
+      "sha256": "478c17178c8f06839b437de995f0504270158bf17719d4ef694d079bcab257ed"
+    },
+    {
+      "path": "handover/order/l00-half.archive.json",
+      "bytes": 186,
+      "sha256": "d87aeb383c9b5b4a2c2bff4896a0bf0cc7023f215291b57b38eff09702da8437"
+    },
+    {
+      "path": "handover/order/l00-half.evidence.json",
+      "bytes": 7292,
+      "sha256": "72fca01446b2e9d65758ceb9dd9054ab4fb48f0fa68ae63198c2f4e90952299a"
+    },
+    {
+      "path": "handover/order/plan-area-8x8.archive.json",
+      "bytes": 396,
+      "sha256": "4f7e87a216c5ea44f778c5fe9f91db147305b4474bd029e5f3b60d2498f32ab3"
+    },
+    {
+      "path": "handover/order/plan-area-8x8.cert.json",
+      "bytes": 11709,
+      "sha256": "b1edfd0647aa76c0ada840aa695f33eaa090bef0fd52b5837debec4cc18a142f"
+    },
+    {
+      "path": "handover/order/plan-area-8x8.csv",
+      "bytes": 472,
+      "sha256": "405367b2853f3281a0e6a78858284f6d0e27dd034d0905b71cb209e43f474028"
+    },
+    {
+      "path": "handover/order/plan-catalog.json",
+      "bytes": 67092,
+      "sha256": "de4bc420ed20115a5a99ac158c64b9d92f49dbf6f2e91193086820591bf5b80b"
+    },
+    {
+      "path": "handover/order/plan-few-cuts.archive.json",
+      "bytes": 344,
+      "sha256": "c54bdf1b5b246afa7190231f9bd00232ccd414114efc1c5e0bbec8f3ba10eb66"
+    },
+    {
+      "path": "handover/order/plan-few-cuts.cert.json",
+      "bytes": 8772,
+      "sha256": "3ede9ee4abc1c11a21e1fbd3691c62e19373b5170c90411c7898d7f5b51621ad"
+    },
+    {
+      "path": "handover/order/plan-few-cuts.csv",
+      "bytes": 257,
+      "sha256": "84494c5810bcd7b8660468a828316e5b5fe6fd2a15d454524cf592e8be698d13"
+    },
+    {
+      "path": "handover/order/plan-tight-relax8-7-guardT00.archive.json",
+      "bytes": 399,
+      "sha256": "049c290cae04e92d58dbe12ce8851c5789206d09bf9445de7907802da933f64c"
+    },
+    {
+      "path": "handover/order/plan-tight-relax8-7-guardT00.cert.json",
+      "bytes": 11676,
+      "sha256": "6d8c57e96ce5daef3fa64be38beff4c9ea220305a39205f8c5f3c9ccbcedba2b"
+    },
+    {
+      "path": "handover/order/tight-7-7-guardT00.ledger.json",
+      "bytes": 4947,
+      "sha256": "737507c2a0bdbf76eb8c8f8de00f9b558decc14648ccbbe81e1da83471539cdf"
+    },
+    {
+      "path": "handover/papers/legacy-projection.json",
+      "bytes": 991,
+      "sha256": "deee5a583da913bf7ca0d449c8262dcc076c3db23d7f889ed32d4a54f61474b2"
+    },
+    {
+      "path": "handover/papers/straight-central.archive.json",
+      "bytes": 346,
+      "sha256": "a26dd3030e06d0fa89b251ddbcd71c84b3b40b83a38be1263350a1bcdcc0601d"
+    },
+    {
+      "path": "handover/papers/straight-central.cert.json",
+      "bytes": 9833,
+      "sha256": "e8b5e02696932eedad0c12615b6e0879751e7b9b7cddb473071b1bd5fd9be4a5"
+    },
+    {
+      "path": "handover/papers/straight-central.csv",
+      "bytes": 264,
+      "sha256": "1fb0f1505237d23e054d707e913f2f3973a6ec2708d622c86e58b7a6b0dd29b4"
+    },
+    {
+      "path": "handover/papers/twist-central.archive.json",
+      "bytes": 343,
+      "sha256": "90128a3c15ba5c1320c30413dfd0bb4cba806d13c18932edfa9c229f1e8a0e9c"
+    },
+    {
+      "path": "handover/papers/twist-central.cert.json",
+      "bytes": 10029,
+      "sha256": "40a5a8b3d9f255b7072cbe4858818bd23d91e3a189553a6dc08a2e40962a3cfe"
+    },
+    {
+      "path": "handover/papers/twist-central.csv",
+      "bytes": 251,
+      "sha256": "2af8517eb38a6033327a350bea5ed86a2290daedbdc48e3c7be68c80a3b25952"
+    },
+    {
+      "path": "handover/receiving/cold-resume-covered-first.archive.json",
+      "bytes": 892,
+      "sha256": "0c702592065c00ff45875e75d52dab097099da9de2dd5860c5a6e237d16aad25"
+    },
+    {
+      "path": "handover/receiving/cold-resume-report.json",
+      "bytes": 885,
+      "sha256": "b7264000220d8e4b702f81604f0fb798eb8ae5c4aedd43c65cf291ad0eeb24a7"
+    },
+    {
+      "path": "handover/receiving/covered.pending.cert.json",
+      "bytes": 11644,
+      "sha256": "2016971ae25966f6d4242cca6f0290a66a2a4267eea7e395a0c4e7854e74b60f"
+    },
+    {
+      "path": "handover/receiving/covered.pending.receipt.json",
+      "bytes": 1710,
+      "sha256": "fc136dc6565ef3902b341f498623b0dc3ba1e73d0735ba018891ab399a1d36ce"
+    },
+    {
+      "path": "handover/receiving/import-guard-report.json",
+      "bytes": 1530,
+      "sha256": "588ceb58ec56eea7fb7ec4f2730b5f612f62eaca317fbec1d5b305a1f58ff2c6"
+    },
+    {
+      "path": "handover/receiving/middle.cert.json",
+      "bytes": 12117,
+      "sha256": "9d73b46581f0ad13256b402b3345a61dbbabd10a8c6d70424adacc237b511869"
+    },
+    {
+      "path": "handover/receiving/middle.receipt.json",
+      "bytes": 1815,
+      "sha256": "e508373ad92712356fbf06218498b9eee7575062c54ed272da3a73e6c540a9a4"
+    },
+    {
+      "path": "handover/receiving/outer.cert.json",
+      "bytes": 12253,
+      "sha256": "b2a04def47ed81cf2b3e51c7ad4da3f878d93bdedba0080d88f8dc9da8f3f921"
+    },
+    {
+      "path": "handover/receiving/outer.receipt.json",
+      "bytes": 1837,
+      "sha256": "06d2ff54f26656be0300143e5c455fb631080521108a6d79efce41b27395e911"
+    },
+    {
+      "path": "handover/receiving/receiving-bundle.json",
+      "bytes": 2320,
+      "sha256": "7085597acf1fc5e4930a2130072f625ec44182b614b22f374f3b8dffe2d43d28"
+    },
+    {
+      "path": "handover/receiving/receiving-handover.archive.json",
+      "bytes": 3555,
+      "sha256": "24327c1f15a0dc6caa2b50e015ad8dec6332261aa08dd5bfdc2b841eb217e05b"
+    },
+    {
+      "path": "handover/shift-run-report.json",
+      "bytes": 5015,
+      "sha256": "52c4ffb6fc5d741e9efd5919c0c1fc77c47ccdb3d15c3e8e106fe416781e3c7a"
+    },
+    {
+      "path": "handover/verification-report.json",
+      "bytes": 7558,
+      "sha256": "1446faaa147161c15b1436645f5f05810e13b51893eb5cedfef6a000c8653460"
+    }
+  ]
+}

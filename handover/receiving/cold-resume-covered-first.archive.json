@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "band": {
+    "serial": "TW-RCV-261206-04",
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "join": "twist",
+    "cuts": []
+  },
+  "order": {
+    "maxCuts": 9,
+    "minPiece": 1,
+    "guard": ""
+  },
+  "sealed": {
+    "serial": "TW-RCV-261206-04",
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "join": "twist",
+    "cuts": [],
+    "seal": "TW-RCV-261206-04/HT"
+  },
+  "active": "covered",
+  "trials": {
+    "covered": {
+      "source": "TW-RCV-261206-04/HT",
+      "key": "covered",
+      "fixture": "COV-830",
+      "sample": {
+        "serial": "TW-RCV-261206-04",
+        "sectors": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "join": "twist",
+        "cuts": [
+          "L00"
+        ]
+      },
+      "observations": [
+        {
+          "mark": "L00",
+          "reason": ""
+        }
+      ]
+    }
+  }
+}

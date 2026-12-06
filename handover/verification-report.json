@@ -1,0 +1,365 @@
+{
+  "kind": "twist-band-verification-report/v1",
+  "generatedAt": "2026-12-06T11:13:35.006Z",
+  "totalChecks": 41,
+  "passed": 41,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "manifest | 全部落盘文件 sha256 与清单一致",
+      "ok": true,
+      "checked": 32
+    },
+    {
+      "name": "cold-open papers/straight-central.archive.json",
+      "ok": true,
+      "cuts": [
+        "L01",
+        "L11",
+        "L21",
+        "L31"
+      ],
+      "pieces": [
+        8,
+        8
+      ],
+      "order": {
+        "maxCuts": 9,
+        "minPiece": 1,
+        "guard": ""
+      }
+    },
+    {
+      "name": "cold-open papers/twist-central.archive.json",
+      "ok": true,
+      "cuts": [
+        "L01",
+        "L11",
+        "L21",
+        "L31"
+      ],
+      "pieces": [
+        16
+      ],
+      "order": {
+        "maxCuts": 9,
+        "minPiece": 1,
+        "guard": ""
+      }
+    },
+    {
+      "name": "cold-open order/l00-half.archive.json",
+      "ok": true,
+      "cuts": [
+        "L00"
+      ],
+      "pieces": [
+        16
+      ],
+      "order": {
+        "maxCuts": 9,
+        "minPiece": 1,
+        "guard": ""
+      }
+    },
+    {
+      "name": "cold-open order/plan-few-cuts.archive.json",
+      "ok": true,
+      "cuts": [
+        "L00",
+        "L32",
+        "T00",
+        "T23"
+      ],
+      "pieces": [
+        2,
+        14
+      ],
+      "order": {
+        "maxCuts": 9,
+        "minPiece": 1,
+        "guard": ""
+      },
+      "ready": true
+    },
+    {
+      "name": "cold-open order/plan-area-8x8.archive.json",
+      "ok": true,
+      "cuts": [
+        "L00",
+        "L02",
+        "L10",
+        "L12",
+        "L20",
+        "L22",
+        "L30",
+        "L32"
+      ],
+      "pieces": [
+        8,
+        8
+      ],
+      "order": {
+        "maxCuts": 9,
+        "minPiece": 1,
+        "guard": ""
+      },
+      "ready": true
+    },
+    {
+      "name": "cold-open order/plan-tight-relax8-7-guardT00.archive.json",
+      "ok": true,
+      "cuts": [
+        "L00",
+        "L02",
+        "L10",
+        "L12",
+        "L20",
+        "L22",
+        "L30",
+        "L32"
+      ],
+      "pieces": [
+        8,
+        8
+      ],
+      "order": {
+        "maxCuts": 8,
+        "minPiece": 7,
+        "guard": "T00"
+      },
+      "ready": true
+    },
+    {
+      "name": "cold-open receiving/cold-resume-covered-first.archive.json",
+      "ok": true,
+      "cuts": [],
+      "pieces": [
+        16
+      ],
+      "order": {
+        "maxCuts": 9,
+        "minPiece": 1,
+        "guard": ""
+      }
+    },
+    {
+      "name": "cold-open receiving/receiving-handover.archive.json",
+      "ok": true,
+      "cuts": [],
+      "pieces": [
+        16
+      ],
+      "order": {
+        "maxCuts": 9,
+        "minPiece": 1,
+        "guard": ""
+      }
+    },
+    {
+      "name": "cert 重算 papers/straight-central.cert.json",
+      "ok": true,
+      "sizes": [
+        8,
+        8
+      ],
+      "traceReachable": false,
+      "checkedRoutes": []
+    },
+    {
+      "name": "cert 重算 papers/twist-central.cert.json",
+      "ok": true,
+      "sizes": [
+        16
+      ],
+      "traceReachable": true,
+      "checkedRoutes": [
+        true
+      ]
+    },
+    {
+      "name": "cert 重算 order/l00-half.evidence.json",
+      "ok": true,
+      "sizes": [
+        16
+      ],
+      "traceReachable": true,
+      "checkedRoutes": []
+    },
+    {
+      "name": "cert 重算 order/plan-few-cuts.cert.json",
+      "ok": true,
+      "sizes": [
+        2,
+        14
+      ],
+      "traceReachable": true,
+      "checkedRoutes": []
+    },
+    {
+      "name": "cert 重算 order/plan-area-8x8.cert.json",
+      "ok": true,
+      "sizes": [
+        8,
+        8
+      ],
+      "traceReachable": true,
+      "checkedRoutes": []
+    },
+    {
+      "name": "cert 重算 order/plan-tight-relax8-7-guardT00.cert.json",
+      "ok": true,
+      "sizes": [
+        8,
+        8
+      ],
+      "traceReachable": true,
+      "checkedRoutes": []
+    },
+    {
+      "name": "adoption 签收 ADOPT-FEW-CUTS-20261206",
+      "ok": true,
+      "passed": true,
+      "tradeoff": "few-cuts"
+    },
+    {
+      "name": "adoption 签收 ADOPT-MORE-AREA-20261206",
+      "ok": true,
+      "passed": true,
+      "tradeoff": "more-area"
+    },
+    {
+      "name": "adoption 签收 ADOPT-TIGHT-RELAX8-GUARDT00-20261206",
+      "ok": true,
+      "passed": true,
+      "tradeoff": "tight-relax8"
+    },
+    {
+      "name": "tight ledger | 7/7/T00 无解且与目录一致",
+      "ok": true,
+      "bestAt7": 5
+    },
+    {
+      "name": "tight ledger | 8/8 组缺最后一刀 L32 时仍为一整片",
+      "ok": true,
+      "sizes": [
+        16
+      ]
+    },
+    {
+      "name": "fixture 回放 receiving/middle.receipt.json",
+      "ok": true,
+      "status": "accept",
+      "replayReason": null,
+      "realCuts": 8
+    },
+    {
+      "name": "fixture 回放 receiving/middle.cert.json",
+      "ok": true,
+      "status": "accept",
+      "replayReason": null,
+      "realCuts": 8
+    },
+    {
+      "name": "fixture 回放 receiving/outer.receipt.json",
+      "ok": true,
+      "status": "reject",
+      "replayReason": null,
+      "realCuts": 8
+    },
+    {
+      "name": "fixture 回放 receiving/outer.cert.json",
+      "ok": true,
+      "status": "reject",
+      "replayReason": null,
+      "realCuts": 8
+    },
+    {
+      "name": "fixture 回放 receiving/covered.pending.receipt.json",
+      "ok": true,
+      "status": "pending",
+      "replayReason": null,
+      "realCuts": 7
+    },
+    {
+      "name": "fixture 回放 receiving/covered.pending.cert.json",
+      "ok": true,
+      "status": "pending",
+      "replayReason": null,
+      "realCuts": 7
+    },
+    {
+      "name": "receiving | 同一原封全程 0 实刀、身份一致",
+      "ok": true,
+      "seal": "TW-RCV-261206-04/HT"
+    },
+    {
+      "name": "cold-resume | Covered 首刀档冷开后从同夹续走到第七真刀与末遮",
+      "ok": true
+    },
+    {
+      "name": "cold-resume | middle 首刀后冷开续走与完整原证一致",
+      "ok": true
+    },
+    {
+      "name": "cold-resume | outer 首刀后冷开续走与完整原证一致",
+      "ok": true
+    },
+    {
+      "name": "import-guard | A-source-paper-swap",
+      "ok": true,
+      "reason": "裁夹来路不符。"
+    },
+    {
+      "name": "import-guard | B-clamp-serial-swap",
+      "ok": true,
+      "reason": "裁夹来路不符。"
+    },
+    {
+      "name": "import-guard | B2-clamp-key-swap",
+      "ok": true,
+      "reason": "裁夹来路不符。"
+    },
+    {
+      "name": "import-guard | C-foreign-guide-sequence",
+      "ok": true,
+      "reason": "导槽与实际原证不符。"
+    },
+    {
+      "name": "import-guard | D-covered-fake-eighth",
+      "ok": true,
+      "reason": "导槽与实际原证不符。"
+    },
+    {
+      "name": "import-guard | E-seal-identity-swap",
+      "ok": true,
+      "reason": "原封身份不符。"
+    },
+    {
+      "name": "import-guard | F-receipt-clamp-splice",
+      "ok": true,
+      "reason": "第 2 导槽不符：本夹真实槽位读出 L02，证书却记 L01（疑似拼入另一夹导槽或伪造遮口）。"
+    },
+    {
+      "name": "csv | papers/straight-central.csv",
+      "ok": true,
+      "rows": 4
+    },
+    {
+      "name": "csv | papers/twist-central.csv",
+      "ok": true,
+      "rows": 4
+    },
+    {
+      "name": "csv | order/plan-few-cuts.csv",
+      "ok": true,
+      "rows": 4
+    },
+    {
+      "name": "csv | order/plan-area-8x8.csv",
+      "ok": true,
+      "rows": 8
+    }
+  ],
+  "failures": []
+}

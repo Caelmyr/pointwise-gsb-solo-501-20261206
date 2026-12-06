@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "band": {
+    "serial": "TW-HT-261206-02",
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "join": "twist",
+    "cuts": [
+      "L01",
+      "L11",
+      "L21",
+      "L31"
+    ]
+  },
+  "order": {
+    "maxCuts": 9,
+    "minPiece": 1,
+    "guard": ""
+  },
+  "sealed": null,
+  "active": null,
+  "trials": {}
+}

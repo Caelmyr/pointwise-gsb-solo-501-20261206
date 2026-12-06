@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>Twist Band · 纸带实验台</title>
 <link rel="stylesheet" href="station.css">
 </head>
@@ -35,7 +36,7 @@
   <div class="first-row">
     <section class="card" aria-labelledby="order-title">
       <h2 id="order-title">余料切单</h2>
-      <p>从首刀 L00 接着做。分开 A、B，A 与储料标在同片，交两片。</p>
+      <p>从首刀 L00 接着做。分开 A、B，A 与储料标在同片，交两片。候选取舍只计算，不会自动动刀；每把刀仍由实裁台按钮逐刀落账。</p>
       <form id="order-form">
         <label>总刀上限 <input id="order-max" type="number" min="1" max="24" value="9" required></label>
         <label>小片最少格 <input id="order-min" type="number" min="1" max="8" value="1" required></label>
@@ -46,11 +47,17 @@
     </section>
     <section class="card archive" aria-labelledby="archive-title">
       <h2 id="archive-title">交班原档</h2>
-      <p>原档带回实际合口、已走的刀和当前夹位。</p>
+      <p>原档带回实际合口、已走的刀和当前夹位。手机冷开半档可直接用 <a id="phone-half-link" href="?archive=handover/order/l00-half.archive.json">?archive 半档链接</a>，或用下方导入。</p>
       <div class="actions"><button id="store" class="quiet">保存本台</button><button id="restore" class="quiet">重开本台</button><button id="get-archive" class="quiet">下载原档</button><label class="file-label" for="open-file">导入原档</label><input id="open-file" type="file" accept=".json,application/json"></div>
       <output id="status" aria-live="polite"></output>
     </section>
   </div>
+  <section class="card plan-card" aria-labelledby="plan-title">
+    <h2 id="plan-title">实切取舍候选 · 依当前真实纸图</h2>
+    <p>枚举从当前已实刀前缀出发的全部续切组，按“刀更少 / 小片留格更多”给 Pareto 取舍与同代价真刀组。点“重算”才计算；候选与采用工单都不会自动划刀，导入或采用后仍须在实裁台逐刀做。</p>
+    <div class="actions"><button id="plan-compute" class="quiet" type="button">重算当前取舍</button><button id="get-plan-catalog" class="quiet" type="button">下载取舍目录 JSON</button></div>
+    <output id="plan-readout" aria-live="polite"></output>
+  </section>
   <section class="card receiver" aria-labelledby="receiver-title">
     <h2 id="receiver-title">封件与裁夹</h2>
     <p id="seal-state">请先合一条完整半扭纸带。</p>

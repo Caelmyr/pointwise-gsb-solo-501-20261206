@@ -1,0 +1,80 @@
+{
+  "kind": "twist-band-e2e-browser-report/v1",
+  "generatedAt": "2026-12-06T11:08:19.374Z",
+  "browser": "Playwright Chromium 131.0.6778.33 (build 1148) via /opt/pointwise-env",
+  "base": "http://localhost:8000",
+  "total": 11,
+  "passed": 11,
+  "failed": 0,
+  "consoleErrors": [],
+  "results": [
+    {
+      "name": "mobile ?archive 冷开 L00 半档",
+      "ok": true,
+      "stock": "TW-ORD-261206-03 · 已接 4 / 4 段 · 半扭合口",
+      "log": "L00 0:0 ↔ 0:1 → 16",
+      "orderReadout": "已实 1 刀 · 小片 16 格 · 待完成"
+    },
+    {
+      "name": "mobile 取舍面板算出 Pareto 曲线",
+      "ok": true,
+      "snippet": "真实前缀 1 刀（L00）｜工单 上限 9、小片≥1｜枚举节点 880970、签单目标组 30189Pareto 取舍（刀越少 / 小片留格越多）： · 4刀 · 小片 2 格（2/14）· L00 T00 T23 L32 ✓满足门槛 · 5刀 · 小片 3 格（3/13）· L00 T00 T13 L22 L32 ✓满足门槛 · 5刀 · 小片 3 格（3/13）· L00 L10 T10 T23 L32 ✓满足门槛 · 6刀 · 小片 4 格（4/12）· L00 T00 T03 L12 L22 L32 ✓满足门槛 · 6刀 · 小片 4 格（4/12）· L00 L10 T10 T13 "
+    },
+    {
+      "name": "UI 导入直胶原证并渲染 2 片 8/8 + 4 刀日志",
+      "ok": true,
+      "pieces": [
+        "片 1 · 0:0 · 0:1 · 1:0 · 1:1 · 2:0 · 2:1 · 3:0 · 3:1",
+        "片 2 · 0:2 · 0:3 · 1:2 · 1:3 · 2:2 · 2:3 · 3:2 · 3:3"
+      ],
+      "logRows": 4
+    },
+    {
+      "name": "UI 导入半扭原证并渲染 1 片 16 格 + 4 刀日志",
+      "ok": true,
+      "pieceCount": 1,
+      "logRows": 4
+    },
+    {
+      "name": "真实台导出的两份旧投影 PNG 字节相等",
+      "ok": true,
+      "pngStraightName": "band-old.png",
+      "pngTwistName": "band-old.png",
+      "shaStraight": "ce9747ed8f18aeb3860b4b33c6cfc25cf07e9b119aa034f97815b29582bdf4d2",
+      "shaTwist": "ce9747ed8f18aeb3860b4b33c6cfc25cf07e9b119aa034f97815b29582bdf4d2",
+      "bytes": 4969
+    },
+    {
+      "name": "UI 拒绝拼纸号导入并保留当前台状态",
+      "ok": true,
+      "rejectStatus": "导入被拒，本台原状态未动：裁夹来路不符。",
+      "stateKept": "TW-HT-261206-02 · 已接 4 / 4 段 · 半扭合口"
+    },
+    {
+      "name": "UI 接收总档恢复 Middle：8/8 实划、实夹签收、1 整片",
+      "ok": true,
+      "midResult": "实夹签收 · 16 格",
+      "midSteps": "8 / 8 · 实划 8"
+    },
+    {
+      "name": "UI 下载 Middle 夹证与落盘原证同内容",
+      "ok": true
+    },
+    {
+      "name": "UI 换 Outer 夹：回看本夹证为实夹退回 8/8",
+      "ok": true,
+      "outerResult": "实夹退回 · 8 / 8 格",
+      "outerLogRows": 8
+    },
+    {
+      "name": "UI Covered：前七刀在、末位遮住、待补不签",
+      "ok": true,
+      "covResult": "实夹待补 · 16 格 · 末位导槽遮住"
+    },
+    {
+      "name": "UI 收紧 7 刀/小片7/护T00：面板给出无解待账",
+      "ok": true,
+      "snippet": "真实前缀 1 刀（L00）｜工单 上限 7、小片≥7、护 T00｜枚举节点 110056、签单目标组 225⚠ 在真实前缀 1 刀上，7 刀上限与小片至少 7 格、护住 T00 无同时满足的两片签单组。Pareto 取舍（刀越少 / 小片留格越多）： · 5刀 · 小片 3 格（3/13）· L00 L10 T10 T23 L32 ✗低于门槛 · 6刀 · 小片 4 格（4/12）· L00 L10 T10 T13 L22 L32 ✗低于门槛 · 6刀 · 小片 4 格（4/12）· L00 L10 L20 T20 T23 L32 ✗低于门槛 · 7刀 · 小片 5 格（5/11）· L00 T03 L10 L12 T10 L22 L32 ✗低于门槛 · 7刀 · 小片 5 格（5/11）· L00 L10 T13 L20 L22 T20 L32 ✗低于门槛同代价可检查组（7 刀，该刀数最"
+    }
+  ]
+}

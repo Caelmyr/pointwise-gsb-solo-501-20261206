@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "band": {
+    "serial": "TW-ORD-261206-03",
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "join": "twist",
+    "cuts": [
+      "L00",
+      "L02",
+      "L10",
+      "L12",
+      "L20",
+      "L22",
+      "L30",
+      "L32"
+    ]
+  },
+  "order": {
+    "maxCuts": 8,
+    "minPiece": 7,
+    "guard": "T00"
+  },
+  "sealed": null,
+  "active": null,
+  "trials": {}
+}

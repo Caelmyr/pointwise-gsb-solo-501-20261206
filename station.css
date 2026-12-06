@@ -38,4 +38,7 @@ input[type=number] {width:58px;}
 input[type=file] {position:absolute; width:1px; height:1px; opacity:0; pointer-events:none;}
 .archive .file-label {display:inline-flex; align-items:center;}
 .receiver output {color:#52416c;}
+.plan-card output {display:block; margin-top:10px; font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.82rem; line-height:1.6; color:#3a3350;}
+.plan-line {white-space:normal; overflow-wrap:anywhere; padding:1px 0; border-bottom:1px dotted #e3dac2;}
+#phone-half-link {color:#332a54; font-weight:700;}
 @media(max-width:665px) {.first-row {grid-template-columns:1fr;} main {padding:12px; gap:12px;} .card {padding:14px;} .strip {gap:4px;}}

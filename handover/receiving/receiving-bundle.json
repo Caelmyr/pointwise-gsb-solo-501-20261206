@@ -1,0 +1,87 @@
+{
+  "kind": "twist-band-receiving-bundle/v1",
+  "shiftDate": "2026-12-06",
+  "sealIdentity": {
+    "seal": "TW-RCV-261206-04/HT",
+    "paperSerial": "TW-RCV-261206-04",
+    "join": "twist",
+    "reversePairs": [
+      {
+        "slot": 0,
+        "id": "S0",
+        "endpointAtSegment3": "3:0",
+        "endpointAtSegment0": "0:3",
+        "rule": "半扭反接：3:y ↔ 0:(3−y)"
+      },
+      {
+        "slot": 1,
+        "id": "S1",
+        "endpointAtSegment3": "3:1",
+        "endpointAtSegment0": "0:2",
+        "rule": "半扭反接：3:y ↔ 0:(3−y)"
+      },
+      {
+        "slot": 2,
+        "id": "S2",
+        "endpointAtSegment3": "3:2",
+        "endpointAtSegment0": "0:1",
+        "rule": "半扭反接：3:y ↔ 0:(3−y)"
+      },
+      {
+        "slot": 3,
+        "id": "S3",
+        "endpointAtSegment3": "3:3",
+        "endpointAtSegment0": "0:0",
+        "rule": "半扭反接：3:y ↔ 0:(3−y)"
+      }
+    ],
+    "originalSealCuts": [],
+    "untouched": true
+  },
+  "fixtures": {
+    "middle": {
+      "clamp": "MID-810",
+      "name": "Middle guide",
+      "receipt": "handover/receiving/middle.receipt.json",
+      "certificate": "handover/receiving/middle.cert.json",
+      "decision": "accept",
+      "sizes": [
+        16
+      ],
+      "realCuts": 8
+    },
+    "outer": {
+      "clamp": "OUT-820",
+      "name": "Outer guide",
+      "receipt": "handover/receiving/outer.receipt.json",
+      "certificate": "handover/receiving/outer.cert.json",
+      "decision": "return",
+      "sizes": [
+        8,
+        8
+      ],
+      "realCuts": 8
+    },
+    "covered": {
+      "clamp": "COV-830",
+      "name": "Covered guide",
+      "receipt": "handover/receiving/covered.pending.receipt.json",
+      "certificate": "handover/receiving/covered.cert.json",
+      "decision": "pending-supplement",
+      "sizes": [
+        16
+      ],
+      "realCuts": 7,
+      "lastObservation": {
+        "mark": null,
+        "reason": "末位导槽遮住"
+      }
+    }
+  },
+  "archives": {
+    "coldResumeFirstCut": "handover/receiving/cold-resume-covered-first.archive.json",
+    "handoverAllFixtures": "handover/receiving/receiving-handover.archive.json"
+  },
+  "importGuardReport": "handover/receiving/import-guard-report.json",
+  "coldResumeReport": "handover/receiving/cold-resume-report.json"
+}

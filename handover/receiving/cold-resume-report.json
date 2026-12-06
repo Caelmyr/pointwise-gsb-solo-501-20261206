@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-06T11:13:35.001Z",
+  "cases": [
+    {
+      "fixture": "covered",
+      "savedAt": "first real cut L00",
+      "reopenedObservations": 1,
+      "resumedMarks": [
+        "L00",
+        "L01",
+        "L10",
+        "L11",
+        "L20",
+        "L21",
+        "L30",
+        null
+      ],
+      "finalRealCuts": 7,
+      "lastHidden": true,
+      "ok": true
+    },
+    {
+      "fixture": "middle",
+      "savedAt": "first real cut",
+      "resumedMarks": [
+        "L00",
+        "L01",
+        "L10",
+        "L11",
+        "L20",
+        "L21",
+        "L30",
+        "L31"
+      ],
+      "ok": true
+    },
+    {
+      "fixture": "outer",
+      "savedAt": "first real cut",
+      "resumedMarks": [
+        "L00",
+        "L02",
+        "L10",
+        "L12",
+        "L20",
+        "L22",
+        "L30",
+        "L32"
+      ],
+      "ok": true
+    }
+  ]
+}

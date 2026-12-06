@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-06T11:13:35.004Z",
+  "attacks": [
+    {
+      "id": "A-source-paper-swap",
+      "description": "把 middle 夹档的原封来源拼到另一条纸号",
+      "outcome": "rejected-import",
+      "reason": "裁夹来路不符。"
+    },
+    {
+      "id": "B-clamp-serial-swap",
+      "description": "把 middle 档内夹号换成 Outer 夹号",
+      "outcome": "rejected-import",
+      "reason": "裁夹来路不符。"
+    },
+    {
+      "id": "B2-clamp-key-swap",
+      "description": "把夹档 key 改成另一夹",
+      "outcome": "rejected-import",
+      "reason": "裁夹来路不符。"
+    },
+    {
+      "id": "C-foreign-guide-sequence",
+      "description": "把 Outer 的导槽观察序列拼进 Middle 本夹档",
+      "outcome": "rejected-import",
+      "reason": "导槽与实际原证不符。"
+    },
+    {
+      "id": "D-covered-fake-eighth",
+      "description": "把 Covered 末位遮口伪造成第八把真刀 L31",
+      "outcome": "rejected-import",
+      "reason": "导槽与实际原证不符。"
+    },
+    {
+      "id": "E-seal-identity-swap",
+      "description": "改换原封身份签名字段",
+      "outcome": "rejected-import",
+      "reason": "原封身份不符。"
+    },
+    {
+      "id": "F-receipt-clamp-splice",
+      "description": "middle 回单拼入 outer 夹号",
+      "outcome": "rejected-by-replay",
+      "reason": "第 2 导槽不符：本夹真实槽位读出 L02，证书却记 L01（疑似拼入另一夹导槽或伪造遮口）。"
+    }
+  ]
+}

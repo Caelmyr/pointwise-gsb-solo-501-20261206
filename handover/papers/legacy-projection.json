@@ -1,0 +1,33 @@
+{
+  "kind": "twist-legacy-projection-equality/v1",
+  "shiftDate": "2026-12-06",
+  "note": "旧投影 drawOld 只消费 oldCounts：纸宽 sides、lanes=4、cells、cuts；两张中央纸均为 4×4/16 格/4 刀。",
+  "papers": [
+    {
+      "serial": "TW-ST-261206-01",
+      "join": "straight",
+      "projection": {
+        "view": "旧纸样投影（只见纸宽、格数、刀数）",
+        "paperWidthSides": 4,
+        "lanes": 4,
+        "gridCells": 16,
+        "cuts": 4,
+        "signature": "W4x4 CELLS16 CUTS4"
+      }
+    },
+    {
+      "serial": "TW-HT-261206-02",
+      "join": "twist",
+      "projection": {
+        "view": "旧纸样投影（只见纸宽、格数、刀数）",
+        "paperWidthSides": 4,
+        "lanes": 4,
+        "gridCells": 16,
+        "cuts": 4,
+        "signature": "W4x4 CELLS16 CUTS4"
+      }
+    }
+  ],
+  "equal": true,
+  "baselineTest": "test/band.test.mjs :: bench | equal old grades hide different actual remnants after four real cuts"
+}

@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "band": {
+    "serial": "TW-RCV-261206-04",
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "join": "twist",
+    "cuts": []
+  },
+  "order": {
+    "maxCuts": 9,
+    "minPiece": 1,
+    "guard": ""
+  },
+  "sealed": {
+    "serial": "TW-RCV-261206-04",
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "join": "twist",
+    "cuts": [],
+    "seal": "TW-RCV-261206-04/HT"
+  },
+  "active": "middle",
+  "trials": {
+    "middle": {
+      "source": "TW-RCV-261206-04/HT",
+      "key": "middle",
+      "fixture": "MID-810",
+      "sample": {
+        "serial": "TW-RCV-261206-04",
+        "sectors": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "join": "twist",
+        "cuts": [
+          "L00",
+          "L01",
+          "L10",
+          "L11",
+          "L20",
+          "L21",
+          "L30",
+          "L31"
+        ]
+      },
+      "observations": [
+        {
+          "mark": "L00",
+          "reason": ""
+        },
+        {
+          "mark": "L01",
+          "reason": ""
+        },
+        {
+          "mark": "L10",
+          "reason": ""
+        },
+        {
+          "mark": "L11",
+          "reason": ""
+        },
+        {
+          "mark": "L20",
+          "reason": ""
+        },
+        {
+          "mark": "L21",
+          "reason": ""
+        },
+        {
+          "mark": "L30",
+          "reason": ""
+        },
+        {
+          "mark": "L31",
+          "reason": ""
+        }
+      ]
+    },
+    "outer": {
+      "source": "TW-RCV-261206-04/HT",
+      "key": "outer",
+      "fixture": "OUT-820",
+      "sample": {
+        "serial": "TW-RCV-261206-04",
+        "sectors": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "join": "twist",
+        "cuts": [
+          "L00",
+          "L02",
+          "L10",
+          "L12",
+          "L20",
+          "L22",
+          "L30",
+          "L32"
+        ]
+      },
+      "observations": [
+        {
+          "mark": "L00",
+          "reason": ""
+        },
+        {
+          "mark": "L02",
+          "reason": ""
+        },
+        {
+          "mark": "L10",
+          "reason": ""
+        },
+        {
+          "mark": "L12",
+          "reason": ""
+        },
+        {
+          "mark": "L20",
+          "reason": ""
+        },
+        {
+          "mark": "L22",
+          "reason": ""
+        },
+        {
+          "mark": "L30",
+          "reason": ""
+        },
+        {
+          "mark": "L32",
+          "reason": ""
+        }
+      ]
+    },
+    "covered": {
+      "source": "TW-RCV-261206-04/HT",
+      "key": "covered",
+      "fixture": "COV-830",
+      "sample": {
+        "serial": "TW-RCV-261206-04",
+        "sectors": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "join": "twist",
+        "cuts": [
+          "L00",
+          "L01",
+          "L10",
+          "L11",
+          "L20",
+          "L21",
+          "L30"
+        ]
+      },
+      "observations": [
+        {
+          "mark": "L00",
+          "reason": ""
+        },
+        {
+          "mark": "L01",
+          "reason": ""
+        },
+        {
+          "mark": "L10",
+          "reason": ""
+        },
+        {
+          "mark": "L11",
+          "reason": ""
+        },
+        {
+          "mark": "L20",
+          "reason": ""
+        },
+        {
+          "mark": "L21",
+          "reason": ""
+        },
+        {
+          "mark": "L30",
+          "reason": ""
+        },
+        {
+          "mark": null,
+          "reason": "末位导槽遮住"
+        }
+      ]
+    }
+  }
+}

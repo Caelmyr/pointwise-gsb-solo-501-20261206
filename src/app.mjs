@@ -3,6 +3,7 @@ import {afterStroke, checkOrder, readOrder} from './order.mjs';
 import {cells, graph, tags} from './paper.mjs';
 import {checkTrial, fit, fixtures, nextStroke} from './receiving.mjs';
 import {openArchive, pack} from './archive.mjs';
+import {planCatalog} from './plan.mjs';
 
 export function bandCsv(band) {
   return 'paper,join,stroke,mark,a,b,piece_sizes\n' + cutLog(band).map(row =>
@@ -105,6 +106,35 @@ function mount() {
   function line(log) {
     return el('li', `${log.mark}  ${log.a} ↔ ${log.b}  → ${[...log.sizes].sort((a,b)=>a-b).join(' / ')}`);
   }
+  let planView = null;
+  function planGroupLine(group) {
+    return `${group.totalCuts}刀 · 小片 ${group.small} 格（${group.sizes.join('/')}）· ${group.cuts.join(' ')}`;
+  }
+  function renderPlan() {
+    const box = $('plan-readout');
+    if (!box) return;
+    if (!planView) { box.textContent = '尚未计算：点“重算当前取舍”，候选只依据本台当前真实已刀位置。'; return; }
+    const cat = planView;
+    const lines = [];
+    lines.push(`真实前缀 ${cat.prefix.length} 刀（${cat.prefix.join(' ') || '无'}）｜工单 上限 ${cat.order.maxCuts}、小片≥${cat.order.minPiece}${cat.order.guard ? `、护 ${cat.order.guard}` : ''}｜枚举节点 ${cat.enumeration.nodes}、签单目标组 ${cat.enumeration.goalGroupCount}`);
+    if (cat.blocked) lines.push(`⚠ ${cat.blocked}`);
+    lines.push('Pareto 取舍（刀越少 / 小片留格越多）：');
+    for (const group of cat.pareto) lines.push(`  · ${planGroupLine(group)}${group.meetsMin ? '  ✓满足门槛' : '  ✗低于门槛'}`);
+    const best = cat.costTable.find(row => row.totalCuts === cat.order.maxCuts) ?? cat.costTable.at(-1);
+    if (best) {
+      lines.push(`同代价可检查组（${best.totalCuts} 刀，该刀数最佳小片 ${best.bestSmall} 格，共 ${best.goalGroupCount} 组）：`);
+      for (const group of best.bestGroups) lines.push(`  · ${planGroupLine(group)}`);
+    }
+    if (cat.admissible.length) {
+      lines.push(`当前工单可采用组 ${cat.admissible.length} 个；最省刀：${planGroupLine(cat.admissible[0])}`);
+    }
+    box.replaceChildren(...lines.map(text => { const node = document.createElement('div'); node.textContent = text; node.className = 'plan-line'; return node; }));
+  }
+  function computePlan() {
+    planView = planCatalog(state.band, state.order);
+    renderPlan();
+    return planView.blocked ? `取舍已算：${planView.blocked}` : `取舍已算：Pareto ${planView.pareto.length} 组，可采用 ${planView.admissible.length} 组（未动任何刀）。`;
+  }
   function renderReceiver() {
     text('seal-state',state.sealed ? `原封 ${state.sealed.seal}` : '请先合一条完整半扭纸带。');
     $('seal').disabled = !!state.sealed || state.band.join !== 'twist' || state.band.cuts.length !== 0;
@@ -149,6 +179,7 @@ function mount() {
     const orderCheck = checkOrder(band,order);
     text('order-readout',`已实 ${orderCheck.count} 刀 · 小片 ${orderCheck.small} 格 · ${orderCheck.ready ? '达到当前工单' : '待完成'}`);
     renderReceiver();
+    renderPlan();
   }
 
   bind('new-band', () => setBand(newBand()));
@@ -165,19 +196,49 @@ function mount() {
   bind('get-archive', () => download('twist-band.json',pack(state),'application/json'));
   bind('get-receipt', () => download('fixture-receipt.json',JSON.stringify(trialReceipt(state.trials[state.active]),null,2),'application/json'));
   bind('get-png', () => $('legacy').toBlob(blob => { if (blob) download('band-old.png',blob,'image/png'); },'image/png'));
+  bind('plan-compute', computePlan);
+  bind('get-plan-catalog', () => {
+    const catalog = planView ?? planCatalog(state.band, state.order);
+    download('plan-catalog.json', JSON.stringify(catalog, null, 2), 'application/json');
+    return '取舍目录 JSON 已下载（候选未动刀）。';
+  });
   $('open-file').addEventListener('change', async event => {
     const file=event.target.files[0];
     if (!file) return;
-    try { const body=await file.text(); action(() => { state=openArchive(body); return '已读原档。'; }); }
-    catch (error) { text('status',error.message); }
+    try {
+      const body = await file.text();
+      const record = openArchive(body); // 先完整校验，失败则不替换本台状态
+      state = record;
+      planView = null;
+      text('status', `已冷开原档：${record.band.serial} · 实刀 ${record.band.cuts.length} · 裁夹 ${Object.keys(record.trials).join('/') || '无'}。`);
+      render();
+    } catch (error) {
+      text('status', `导入被拒，本台原状态未动：${error.message}`);
+    }
     event.target.value='';
   });
   $('order-form').addEventListener('submit',event => {
     event.preventDefault();
     action(() => {
       state = {...state,order:readOrder({maxCuts:$('order-max').valueAsNumber,minPiece:$('order-min').valueAsNumber,guard:$guard.value})};
-      return '切单已更新，沿用已实刀位。';
+      planView = null;
+      return '切单已更新，沿用已实刀位；候选请重新计算。';
     });
   });
+  // 手机冷开：/?archive=handover/order/l00-half.archive.json
+  const archiveParam = new URLSearchParams(location.search).get('archive');
+  if (archiveParam) {
+    const url = archiveParam.startsWith('/') ? archiveParam : new URL(archiveParam, location.href).pathname;
+    fetch(url, {cache: 'no-store'}).then(response => {
+      if (!response.ok) throw new RangeError(`原档 HTTP ${response.status}`);
+      return response.text();
+    }).then(body => {
+      const record = openArchive(body);
+      state = record;
+      planView = null;
+      text('status', `手机冷开半档成功：${record.band.serial} · 前缀刀 ${record.band.cuts.join(',') || '无'}。`);
+      render();
+    }).catch(error => text('status', `?archive 冷开失败：${error.message}`));
+  }
   render();
 }

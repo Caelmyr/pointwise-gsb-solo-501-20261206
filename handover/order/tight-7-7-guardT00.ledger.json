@@ -1,0 +1,240 @@
+{
+  "kind": "twist-order-tight-ledger/v1",
+  "shiftDate": "2026-12-06",
+  "requestedOrder": {
+    "maxCuts": 7,
+    "minPiece": 7,
+    "guard": "T00"
+  },
+  "realPosition": {
+    "sourceHalfArchive": "handover/order/l00-half.archive.json",
+    "serial": "TW-ORD-261206-03",
+    "prefixCuts": [
+      "L00"
+    ]
+  },
+  "verdict": "BLOCKED_NO_SIGNABLE_PLAN",
+  "conclusion": "护 T00、总刀≤7、小片≥7 三个条件在真实 L00 位置上无解：枚举 110056 个续切节点，达标组 0；7 刀最佳签单组仅 5/11（两个同代价真刀组，均不含 T00）。",
+  "enumeration": {
+    "nodes": 110056,
+    "goalGroupCount": 225,
+    "availableKnives": 22
+  },
+  "costTableAtCap7": {
+    "totalCuts": 7,
+    "goalGroupCount": 203,
+    "sizeDistribution": {
+      "2": 17,
+      "3": 151,
+      "4": 33,
+      "5": 2
+    },
+    "bestSmall": 5,
+    "bestGroups": [
+      {
+        "totalCuts": 7,
+        "addedCount": 6,
+        "cuts": [
+          "L00",
+          "T03",
+          "L10",
+          "L12",
+          "T10",
+          "L22",
+          "L32"
+        ],
+        "added": [
+          "T03",
+          "L10",
+          "L12",
+          "T10",
+          "L22",
+          "L32"
+        ],
+        "sizes": [
+          5,
+          11
+        ],
+        "small": 5,
+        "large": 11,
+        "meetsMin": false,
+        "pieces": [
+          [
+            "0:0",
+            "1:0",
+            "1:3",
+            "2:3",
+            "3:3"
+          ],
+          [
+            "0:1",
+            "0:2",
+            "0:3",
+            "1:1",
+            "1:2",
+            "2:0",
+            "2:1",
+            "2:2",
+            "3:0",
+            "3:1",
+            "3:2"
+          ]
+        ]
+      },
+      {
+        "totalCuts": 7,
+        "addedCount": 6,
+        "cuts": [
+          "L00",
+          "L10",
+          "T13",
+          "L20",
+          "L22",
+          "T20",
+          "L32"
+        ],
+        "added": [
+          "L10",
+          "T13",
+          "L20",
+          "L22",
+          "T20",
+          "L32"
+        ],
+        "sizes": [
+          5,
+          11
+        ],
+        "small": 5,
+        "large": 11,
+        "meetsMin": false,
+        "pieces": [
+          [
+            "0:0",
+            "1:0",
+            "2:0",
+            "2:3",
+            "3:3"
+          ],
+          [
+            "0:1",
+            "0:2",
+            "0:3",
+            "1:1",
+            "1:2",
+            "1:3",
+            "2:1",
+            "2:2",
+            "3:0",
+            "3:1",
+            "3:2"
+          ]
+        ]
+      }
+    ]
+  },
+  "balancedRouteAtSevenCuts": {
+    "sequence": [
+      "L00",
+      "L02",
+      "L10",
+      "L12",
+      "L20",
+      "L22",
+      "L30"
+    ],
+    "evaluation": {
+      "cuts": [
+        "L00",
+        "L02",
+        "L10",
+        "L12",
+        "L20",
+        "L22",
+        "L30"
+      ],
+      "pieceCount": 1,
+      "sizes": [
+        16
+      ],
+      "pieces": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "0:3",
+          "1:0",
+          "1:1",
+          "1:2",
+          "1:3",
+          "2:0",
+          "2:1",
+          "2:2",
+          "2:3",
+          "3:0",
+          "3:1",
+          "3:2",
+          "3:3"
+        ]
+      ],
+      "goal": false
+    },
+    "meaning": "8/8 对称组的最后一刀 L32（3:2↔3:3）正是把内圈片与外圈环断开的第 8 刀；在 7 刀上限下不划 L32，全纸仍连通为 1 片 16 格，不能签两片单。"
+  },
+  "minimalRelaxationToSign": {
+    "order": {
+      "maxCuts": 8,
+      "minPiece": 7,
+      "guard": "T00"
+    },
+    "uniqueAdmissibleGroup": {
+      "totalCuts": 8,
+      "addedCount": 7,
+      "cuts": [
+        "L00",
+        "L02",
+        "L10",
+        "L12",
+        "L20",
+        "L22",
+        "L30",
+        "L32"
+      ],
+      "added": [
+        "L02",
+        "L10",
+        "L12",
+        "L20",
+        "L22",
+        "L30",
+        "L32"
+      ],
+      "sizes": [
+        8,
+        8
+      ],
+      "small": 8,
+      "large": 8,
+      "meetsMin": true
+    },
+    "adoptedArtifact": "handover/order/plan-tight-relax8-7-guardT00.archive.json"
+  },
+  "options": [
+    {
+      "id": "keep-all-three",
+      "verdict": "不可签/保持待账",
+      "detail": "7 刀且小片≥7 无真实组；不得把候选预演记作实划。"
+    },
+    {
+      "id": "relax-count-to-8",
+      "verdict": "可签（已实际完成）",
+      "detail": "上限放到 8、保留 min7 与护 T00，唯一达标组即 8/8 对称组（全程不使用 T00），见 plan-tight-relax8 回单。"
+    },
+    {
+      "id": "keep-7-lower-min-to-5",
+      "verdict": "可采用候选但需班长改门槛",
+      "detail": "G7a/G7b 两组 7 刀 5/11 且避开 T00，见 costTableAtCap7.bestGroups；min 仍为 7 时本工单继续待完成。"
+    }
+  ],
+  "rule": "只能从真实做到的 L00 位置接着算；候选与采用工单不会自动动刀。"
+}

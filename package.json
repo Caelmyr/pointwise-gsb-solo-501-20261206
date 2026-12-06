@@ -1,0 +1,14 @@
+{
+  "name": "twist-band-paper-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twist Band 纸样室：四段接齐、直胶/半扭合口、真实刀位裁切实证与裁夹回单",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "node --test",
+    "shift": "node tools/run-shift.mjs",
+    "verify": "node tools/verify-handover.mjs"
+  },
+  "engines": {"node": ">=22"}
+}

@@ -1,0 +1,365 @@
+{
+  "kind": "twist-band-evidence-v1",
+  "document": "实切纸样原证",
+  "role": "余料切单·首刀半档（仅 L00 实划）",
+  "title": "Twist Band L00 首刀半档原证（手机冷开）",
+  "shiftDate": "2026-12-06",
+  "paper": {
+    "serial": "TW-ORD-261206-03",
+    "join": "twist",
+    "joinLabel": "半扭合口（反接 3−y）",
+    "sectors": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "sectorCount": 4,
+    "columns": 4,
+    "totalCells": 16,
+    "notation": "原格记作 x:y，x 为段号、y 为列号，两者均为 0..3。",
+    "marks": {
+      "A": "0:0",
+      "B": "0:1",
+      "Reserve": "3:3"
+    }
+  },
+  "knifeLegend": {
+    "notation": "原格记作 x:y，x 为段号、y 为列号，两者均为 0..3。",
+    "L": "Lxy = 同段 x 内从列 y 到列 y+1 的刀位（y=0..2）。",
+    "T": "Txy = 同列 y 从段 x 到段 x+1 的刀位（x=0..2）。",
+    "S": "S0..S3 是四条胶口，只合不裁，任何工单都不能把 S 记作实划。"
+  },
+  "gluePairs": [
+    {
+      "slot": 0,
+      "id": "S0",
+      "endpointAtSegment3": "3:0",
+      "endpointAtSegment0": "0:3",
+      "rule": "半扭反接：3:y ↔ 0:(3−y)"
+    },
+    {
+      "slot": 1,
+      "id": "S1",
+      "endpointAtSegment3": "3:1",
+      "endpointAtSegment0": "0:2",
+      "rule": "半扭反接：3:y ↔ 0:(3−y)"
+    },
+    {
+      "slot": 2,
+      "id": "S2",
+      "endpointAtSegment3": "3:2",
+      "endpointAtSegment0": "0:1",
+      "rule": "半扭反接：3:y ↔ 0:(3−y)"
+    },
+    {
+      "slot": 3,
+      "id": "S3",
+      "endpointAtSegment3": "3:3",
+      "endpointAtSegment0": "0:0",
+      "rule": "半扭反接：3:y ↔ 0:(3−y)"
+    }
+  ],
+  "executedSequence": [
+    "L00"
+  ],
+  "realCutCount": 1,
+  "strokes": [
+    {
+      "n": 1,
+      "mark": "L00",
+      "kind": "long",
+      "a": "0:0",
+      "b": "0:1",
+      "afterCut": "0:0 ↔ 0:1 断开",
+      "pieceSizes": [
+        16
+      ],
+      "piecesAfter": [
+        [
+          "0:0",
+          "0:1",
+          "0:2",
+          "0:3",
+          "1:0",
+          "1:1",
+          "1:2",
+          "1:3",
+          "2:0",
+          "2:1",
+          "2:2",
+          "2:3",
+          "3:0",
+          "3:1",
+          "3:2",
+          "3:3"
+        ]
+      ]
+    }
+  ],
+  "final": {
+    "pieceCount": 1,
+    "sizes": [
+      16
+    ],
+    "pieces": [
+      {
+        "piece": 1,
+        "cells": [
+          "0:0",
+          "0:1",
+          "0:2",
+          "0:3",
+          "1:0",
+          "1:1",
+          "1:2",
+          "1:3",
+          "2:0",
+          "2:1",
+          "2:2",
+          "2:3",
+          "3:0",
+          "3:1",
+          "3:2",
+          "3:3"
+        ],
+        "size": 16,
+        "completeOriginalCells": "0:0 · 0:1 · 0:2 · 0:3 · 1:0 · 1:1 · 1:2 · 1:3 · 2:0 · 2:1 · 2:2 · 2:3 · 3:0 · 3:1 · 3:2 · 3:3",
+        "connectedByRemainingSeams": true,
+        "spanningEdges": [
+          {
+            "mark": "T00",
+            "kind": "across",
+            "a": "0:0",
+            "b": "1:0"
+          },
+          {
+            "mark": "S3",
+            "kind": "glue",
+            "a": "3:3",
+            "b": "0:0"
+          },
+          {
+            "mark": "L10",
+            "kind": "long",
+            "a": "1:0",
+            "b": "1:1"
+          },
+          {
+            "mark": "T10",
+            "kind": "across",
+            "a": "1:0",
+            "b": "2:0"
+          },
+          {
+            "mark": "T23",
+            "kind": "across",
+            "a": "2:3",
+            "b": "3:3"
+          },
+          {
+            "mark": "L32",
+            "kind": "long",
+            "a": "3:2",
+            "b": "3:3"
+          },
+          {
+            "mark": "T01",
+            "kind": "across",
+            "a": "0:1",
+            "b": "1:1"
+          },
+          {
+            "mark": "L11",
+            "kind": "long",
+            "a": "1:1",
+            "b": "1:2"
+          },
+          {
+            "mark": "T11",
+            "kind": "across",
+            "a": "1:1",
+            "b": "2:1"
+          },
+          {
+            "mark": "T20",
+            "kind": "across",
+            "a": "2:0",
+            "b": "3:0"
+          },
+          {
+            "mark": "T13",
+            "kind": "across",
+            "a": "1:3",
+            "b": "2:3"
+          },
+          {
+            "mark": "L22",
+            "kind": "long",
+            "a": "2:2",
+            "b": "2:3"
+          },
+          {
+            "mark": "L31",
+            "kind": "long",
+            "a": "3:1",
+            "b": "3:2"
+          },
+          {
+            "mark": "L01",
+            "kind": "long",
+            "a": "0:1",
+            "b": "0:2"
+          },
+          {
+            "mark": "S0",
+            "kind": "glue",
+            "a": "3:0",
+            "b": "0:3"
+          }
+        ],
+        "walk": [
+          "0:0",
+          "1:0",
+          "1:1",
+          "0:1",
+          "0:2",
+          "0:1",
+          "1:1",
+          "1:2",
+          "1:1",
+          "2:1",
+          "1:1",
+          "1:0",
+          "2:0",
+          "3:0",
+          "0:3",
+          "3:0",
+          "2:0",
+          "1:0",
+          "0:0",
+          "3:3",
+          "2:3",
+          "1:3",
+          "2:3",
+          "2:2",
+          "2:3",
+          "3:3",
+          "3:2",
+          "3:1",
+          "3:2",
+          "3:3",
+          "0:0"
+        ],
+        "walkCells": [
+          "0:0",
+          "1:0",
+          "1:1",
+          "0:1",
+          "0:2",
+          "0:1",
+          "1:1",
+          "1:2",
+          "1:1",
+          "2:1",
+          "1:1",
+          "1:0",
+          "2:0",
+          "3:0",
+          "0:3",
+          "3:0",
+          "2:0",
+          "1:0",
+          "0:0",
+          "3:3",
+          "2:3",
+          "1:3",
+          "2:3",
+          "2:2",
+          "2:3",
+          "3:3",
+          "3:2",
+          "3:1",
+          "3:2",
+          "3:3",
+          "0:0"
+        ]
+      }
+    ]
+  },
+  "traceFrom00To33": {
+    "from": "0:0",
+    "to": "3:3",
+    "reachable": true,
+    "fromPieceCells": [
+      "0:0",
+      "0:1",
+      "0:2",
+      "0:3",
+      "1:0",
+      "1:1",
+      "1:2",
+      "1:3",
+      "2:0",
+      "2:1",
+      "2:2",
+      "2:3",
+      "3:0",
+      "3:1",
+      "3:2",
+      "3:3"
+    ],
+    "toPieceCells": [
+      "0:0",
+      "0:1",
+      "0:2",
+      "0:3",
+      "1:0",
+      "1:1",
+      "1:2",
+      "1:3",
+      "2:0",
+      "2:1",
+      "2:2",
+      "2:3",
+      "3:0",
+      "3:1",
+      "3:2",
+      "3:3"
+    ],
+    "pieceCount": 1,
+    "boundaryCuts": [],
+    "bridgeRestorations": [],
+    "shortestRoute": {
+      "valid": true,
+      "from": "0:0",
+      "to": "3:3",
+      "steps": [
+        {
+          "mark": "S3",
+          "kind": "glue",
+          "a": "3:3",
+          "b": "0:0",
+          "from": "0:0",
+          "to": "3:3"
+        }
+      ],
+      "seamCount": 1,
+      "glueSteps": 1
+    },
+    "checkedRoutes": []
+  },
+  "legacyProjection": {
+    "view": "旧纸样投影（只见纸宽、格数、刀数）",
+    "paperWidthSides": 4,
+    "lanes": 4,
+    "gridCells": 16,
+    "cuts": 1,
+    "signature": "W4x4 CELLS16 CUTS1"
+  },
+  "antiFabrication": {
+    "firstCutIsReal": true,
+    "everyCutReplayedThroughSlit": true,
+    "glueNeverCut": true
+  }
+}
